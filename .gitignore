@@ -3,3 +3,12 @@ dist/
 .DS_Store
 ._*
 *.log
+
+# Local credentials (catalogue data and research remain versioned)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+secrets*.json
